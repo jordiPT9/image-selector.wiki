@@ -1,1 +1,1 @@
-Zinkindata
+Zinkindata ©
