@@ -23,7 +23,9 @@
 - Solo se permite actualizar el campo status después de crear la autorización y no puede ser nulo.
 
 # Reglas de aplicación
-- El end date debe coincidir con la configuración de caducidad del centro para autorizaciones de matriculas permanentes.
-- Solo administradores pueden crear autorizaciones de tipo permanente y personalizada.
+- Al crear una autorizacion de matricula, si el tipo es permanente el end date debe ser el configurado en el centro.
+- Al crear una autorizacion de matricula, el estado debe ser el configurado en el centro
+- El should notify expiration solo debe ser true en autorizaciones de matricula con vigencias superiores a 6 meses.
+- Solo administradores pueden crear autorizaciones de tipo permanente y personalizada (aparte de un dia).
 - Solo administradores pueden actualizar el status.
 
